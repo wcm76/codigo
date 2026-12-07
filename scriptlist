@@ -389,6 +389,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/50.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:-1 group-title="Cine" tvg-logo="",STVDI0_VNIV3R54L
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
+#EXTINF:-1 group-title="Cine" tvg-logo="",VNIV3R54L_CIN3M4
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/61.m3u8
 #EXTINF:-1 group-title="Cine" tvg-logo="https://imgur.com/dxsSKY0",AMC_SERIE
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/42.m3u8
 #EXTINF:-1 group-title="Cine" tvg-logo="https://i.imgur.com/qbeA8kP.png",Cine Clasico
