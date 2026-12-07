@@ -176,6 +176,7 @@ https://imps-smrfs.otteravision.com/imps/smrfs/smrfs_720.m3u8
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 #EXTINF:-1 group-title="Infantil" tvg-logo="https://i.imgur.com/6Z4Gjpj.png",DISNEY-JR 
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+###http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/114.m3u8
 #EXTINF:-1 group-title="Infantil" tvg-logo="",CART00NIT0 
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/70.m3u8
 #EXTINF:-1 group-title="Infantil" tvg-logo="https://i.imgur.com/Y6hiDmG.png",TOONCAST
@@ -348,14 +349,16 @@ https://s2.tvdatta.com:3687/hybrid/play.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
 ###http://181.224.200.5:2277/play/aa07/index.m3u8
 ###http://190.61.47.54:8000/play/a004/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/R8w5u53.png",MX|E5PN2
+#EXTINF:-1 group-title="Deportes" tvg-logo="",MX|E5PN2
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/88.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/R8w5u53.png",AR|E5PN3
+#EXTINF:-1 group-title="Deportes" tvg-logo="h",AR|E5PN3
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/90.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/R8w5u53.png",AR|E5PN4
+#EXTINF:-1 group-title="Deportes" tvg-logo="",AR|E5PN4
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/91.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/R8w5u53.png",AR|E5PN5
+#EXTINF:-1 group-title="Deportes" tvg-logo="h",AR|E5PN5
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/92.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="",AR|E5PN Premium
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/vw0CdkC.png",D5P0RT5
 http://190.117.20.37:8000/play/a08d/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="",claro_5P0RT5
