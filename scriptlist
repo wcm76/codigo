@@ -22,8 +22,10 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="", HISTORIA
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="", DISCOVERY Theather
+#EXTINF:-1 group-title="Documental" tvg-logo="", DISC0V3RY Theather
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/21.m3u8
+#EXTINF:-1 group-title="Documental" tvg-logo="", DISC0V3RY H&H
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/40.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="", El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
