@@ -350,6 +350,12 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
 ###http://190.61.47.54:8000/play/a004/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/R8w5u53.png",MX|E5PN2
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/88.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/R8w5u53.png",AR|E5PN3
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/90.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/R8w5u53.png",AR|E5PN4
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/91.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/R8w5u53.png",AR|E5PN5
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/92.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/vw0CdkC.png",D5P0RT5
 http://190.117.20.37:8000/play/a08d/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="",claro_5P0RT5
