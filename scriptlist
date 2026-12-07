@@ -174,8 +174,11 @@ https://imps-smrfs.otteravision.com/imps/smrfs/smrfs_720.m3u8
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 #EXTINF:-1 group-title="Infantil" tvg-logo="https://i.imgur.com/6Z4Gjpj.png",DISNEY-JR 
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+#EXTINF:-1 group-title="Infantil" tvg-logo="",CART00NIT0 
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/70.m3u8
 #EXTINF:-1 group-title="Infantil" tvg-logo="https://i.imgur.com/Y6hiDmG.png",TOONCAST
 https://streaming.onnethn.com/TOONCAST/tracks-v1a1/mono.ts.m3u8
+###http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:-1 group-title="Infantil" tvg-logo="",DISNEY 
 http://45.134.141.161:2200/ARG/Disney_Jr/index.m3u8
 #EXTINF:-1 group-title="Infantil" tvg-logo="",NickJR
@@ -348,6 +351,8 @@ http://190.117.20.37:8000/play/a08d/index.m3u8
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="",TYC_5P0RT5
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/60.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="",TNT_5P0RT5
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/4vUUQn4.jpeg",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/7DvhvBq.png",Bein Sports Extra ñ
