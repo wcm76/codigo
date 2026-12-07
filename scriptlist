@@ -17,7 +17,8 @@ https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8
 http://45.70.201.81:8000/play/a01b/index.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="https://i.ibb.co/wNNgZQ95/8Ezli-F6.png", GARAGE TV
 https://stream1.sersat.com/hls/garagetv.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="", N4TGEO
+#EXTINF:-1 group-title="Documental" tvg-logo="", N4TG3O
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/45.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="", DISC0V3RY_CHANNEL
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="", HISTORIA
@@ -28,7 +29,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/21.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="", HTV
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/40.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="", El Gourmet
+#EXTINF:-1 group-title="Documental" tvg-logo="", El G0VRMET
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
 #EXTINF:-1 group-title="Noticia" tvg-logo="https://i.ibb.co/B2PFtVD5/6Hht-U5o.png",DW En Español
