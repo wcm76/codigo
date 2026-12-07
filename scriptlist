@@ -335,6 +335,8 @@ http://181.224.200.5:2277/play/aa07/index.m3u8
 ###http://190.61.47.54:8000/play/a004/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/vw0CdkC.png",D5P0RT5
 http://190.117.20.37:8000/play/a08d/index.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="",claro_5P0RT5
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/4vUUQn4.jpeg",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://i.imgur.com/7DvhvBq.png",Bein Sports Extra ñ
