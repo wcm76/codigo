@@ -118,6 +118,8 @@ https://amg00658-amg00658c102-canelatv-international-7231.playouts.now.amagi.tv/
 https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/ESBzkgm.png",KANAL D Drama
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-canelatv/playlist.m3u8
+#EXTINF:-1 group-title="Novelas" tvg-logo="",PA5I0N3S
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/47.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="",ECUAVISA
 https://jireh-4-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/WdTunAB.png",BonitaTV Doramas Korea
