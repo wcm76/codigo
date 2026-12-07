@@ -285,7 +285,8 @@ https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
 ###http://walma.strangled.net:8989/btnscrtn/latina_transcoder6.stream/chunks.m3u8
 #EXTINF:-1 group-title="Perú" tvg-logo="https://i.imgur.com/QWIg69V.png",PE | PANAMERICANA
-http://190.93.224.42/PANAMERICANA/index.m3u8
+http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+###http://190.93.224.42/PANAMERICANA/index.m3u8
 #EXTINF:-1 group-title="Perú" tvg-logo="https://i.ibb.co/PvJHFKzy/rpp.png",PE | R.P.P
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Perú"tvg-logo="https://i.ibb.co/7dZvdnMf/ATV.png",ATV
