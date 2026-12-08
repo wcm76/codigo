@@ -60,7 +60,12 @@ https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
 #EXTINF:-1 group-title="TVLatino" tvg-logo="https://i.ibb.co/4wvhtcR9/z-J549u-P.png",CL| LA RED
 
 #EXTINF:-1 group-title="TVLatino"  tvg-logo="https://i.ibb.co/tp3dkDPb/Z15Psuu.png",CL |OLI RetroTV
-
+#EXTINF:-1 group-title="TVLatino"  tvg-logo="",AR |lA 13
+https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 group-title="TVLatino"  tvg-logo="",AR |NETV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 group-title="TVLatino"  tvg-logo="",ARG |canal 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 group-title="TVLatino" tvg-logo="https://i.ibb.co/bM5fPm4T/Z3Qwxnb.png",BO| CTV
 
 #EXTINF:-1 group-title="TVLatino"  tvg-logo="https://i.ibb.co/j9fCHCyF/atb.png",BO| ATB
@@ -91,8 +96,7 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
 #EXTINF:-1 group-title="TVLatino"  tvg-logo="https://i.imgur.com/HhPxbi9.png",VE |Tele Color
 https://cloud.livescast.com:19360/telecolor/telecolor.m3u8
-#EXTINF:-1 group-title="TVLatino"  tvg-logo="",ARG |canal 26
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+
 #EXTINF:-1 group-title="TVLatino"  tvg-logo="https://i.imgur.com/FIRoBgB.png",CUB |Canal Marti
 https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist_1080.m3u8
 #EXTINF:-1 group-title="TVLatino" tvg-logo="https://i.imgur.com/nWSAeyP.png",MX| Telemundo
@@ -104,6 +108,14 @@ https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="",MX| ESTRELLAS
 http://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="",MX| TELEMUNDO
+#EXTINF:-1 group-title="Novelas" tvg-logo="",MX| AZTECA INTERNACIONAL
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+#EXTINF:-1 group-title="Novelas" tvg-logo="",MX| ADN40
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:-1 group-title="Novelas" tvg-logo="",MX| ESTRELLAS
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 group-title="Novelas" tvg-logo="",MX| CIUDAD MAGAZINE
+https://live-01-07-ciudad.vodgc.net/live-01-07-ciudad.vodgc.net/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="",CH| TVN3
 http://mdstrm.com/live-stream-playlist-v/5653641561b4eba30a7e4929.m3u8
 
@@ -118,6 +130,7 @@ https://amg00658-amg00658c102-canelatv-international-7231.playouts.now.amagi.tv/
 https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/ESBzkgm.png",KANAL D Drama
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-canelatv/playlist.m3u8
+###https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="",PA5I0N3S
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/47.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="",ECUAVISA
